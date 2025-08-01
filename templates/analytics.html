@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<!--  Statistics -->
+<div class="row text-center mb-4 fade-in">
+  <div class="col-md-3"><div class="stat-card"><span id="statsTotal"    class="stat-number">0</span><span class="stat-label">Total</span></div></div>
+  <div class="col-md-3"><div class="stat-card"><span id="statsAverage"  class="stat-number">0.0</span><span class="stat-label">Avg Rating</span></div></div>
+  <div class="col-md-2"><div class="stat-card"><span id="statsPositive" class="stat-number">0</span><span class="stat-label">Positive</span></div></div>
+  <div class="col-md-2"><div class="stat-card"><span id="statsNegative" class="stat-number">0</span><span class="stat-label">Negative</span></div></div>
+  <div class="col-md-2"><div class="stat-card"><span id="statsNeutral"  class="stat-number">0</span><span class="stat-label">Neutral</span></div></div>
+</div>
+
+<!--  Charts -->
+<div class="row fade-in">
+  <div class="col-md-6"><div class="card"><div class="card-body"><div class="chart-container"><canvas id="ratingChart"></canvas></div></div></div></div>
+  <div class="col-md-6"><div class="card"><div class="card-body"><div class="chart-container"><canvas id="sentimentChart"></canvas></div></div></div></div>
+</div>
+
+<!--  Recent Feedback -->
+<div class="row mt-5 fade-in">
+  <div class="col-12">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title mb-3">Recent Feedback</h5>
+        <div class="table-responsive">
+          <table class="table table-striped table-hover">
+            <thead>
+              <tr><th>#</th><th>Name</th><th>Category</th><th>Rating</th><th>Sentiment</th><th>Comment</th></tr>
+            </thead>
+            <tbody id="feedbackTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

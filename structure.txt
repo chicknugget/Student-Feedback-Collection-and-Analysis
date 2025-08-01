@@ -1,0 +1,13 @@
+student-feedback-system/
+├── app.py                    # Main Flask application
+├── requirements.txt          # Python dependencies  
+├── README.md                # Complete documentation
+├── static/
+│   ├── css/
+│   │   └── style.css        # Custom styling with animations
+│   └── js/
+│       └── main.js          # localStorage utilities
+└── templates/
+    ├── base.html            # Base template with navigation
+    ├── index.html           # Feedback submission form
+    └── analytics.html       # Analytics dashboard
